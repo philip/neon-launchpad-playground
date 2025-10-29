@@ -1,0 +1,30 @@
+{
+  "name": "neon-launchpad-example-react-vite",
+  "private": true,
+  "version": "0.0.1",
+  "type": "module",
+  "description": "Example React + Vite app with Neon Launchpad integration",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "setup-db": "npx get-db",
+    "setup-db:seed": "npx get-db --seed ./init.sql",
+    "reset": "rm -f .env.local && echo '✓ Cleaned .env.local - run dev to create a new database'",
+    "db:claim": "npx get-db claim"
+  },
+  "dependencies": {
+    "pg": "^8.13.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.11.10",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.3",
+    "vite": "^6.0.0",
+    "vite-plugin-db": "latest"
+  }
+}
+

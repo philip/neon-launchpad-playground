@@ -1,0 +1,30 @@
+{
+  "name": "neon-launchpad-example-nextjs-app-router",
+  "version": "0.0.1",
+  "private": true,
+  "description": "Next.js App Router example with Neon Launchpad",
+  "scripts": {
+    "predev": "npx get-db --yes --seed ./init.sql --prefix NEXT_PUBLIC_",
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "setup-db": "npx get-db --prefix NEXT_PUBLIC_",
+    "setup-db:seed": "npx get-db --seed ./init.sql --prefix NEXT_PUBLIC_",
+    "reset": "rm -f .env && echo '✓ Cleaned .env - run dev to create a new database'",
+    "db:claim": "npx get-db claim"
+  },
+  "dependencies": {
+    "next": "^15.0.3",
+    "pg": "^8.13.1",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^20",
+    "@types/pg": "^8.11.10",
+    "@types/react": "^18",
+    "@types/react-dom": "^18",
+    "typescript": "^5"
+  }
+}
+

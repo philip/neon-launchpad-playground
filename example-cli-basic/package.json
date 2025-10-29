@@ -1,0 +1,21 @@
+{
+  "name": "neon-launchpad-example-cli-basic",
+  "version": "0.0.1",
+  "description": "Basic CLI example with Neon Launchpad - no frameworks",
+  "type": "module",
+  "scripts": {
+    "setup-db": "npx get-db",
+    "setup-db:seed": "npx get-db --seed ./init.sql",
+    "setup-db:auto": "npx get-db --yes",
+    "reset": "rm -f .env && echo '✓ Cleaned .env - run setup-db to create a new database'",
+    "db:claim": "npx get-db claim",
+    "test:connection": "node test-connection.js",
+    "query:users": "node query-users.js"
+  },
+  "dependencies": {
+    "pg": "^8.13.1",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {}
+}
+
